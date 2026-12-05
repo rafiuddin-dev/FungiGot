@@ -131,9 +131,15 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
           <a
             href="#top"
-            className="font-display text-xl font-semibold tracking-tight text-[#1E563F] dark:text-[#68D391] whitespace-nowrap shrink-0"
+            className="flex items-center gap-2.5 font-display text-xl font-semibold tracking-tight text-[#1E563F] dark:text-[#68D391] whitespace-nowrap shrink-0"
           >
-            FungiGot
+            <img
+              src="/assets/aistudio/rsz_fungigot_mushroom_identification_logo_71447113.jpg"
+              alt="FungiGot logo"
+              referrerPolicy="no-referrer"
+              className="w-10 h-10 rounded-lg object-cover border border-[#D8DDD6] dark:border-[#2B3732] shrink-0"
+            />
+            <span>FungiGot</span>
           </a>
 
           <nav
@@ -274,7 +280,15 @@ export default function App() {
 
       <footer className="border-t border-[#D8DDD6] dark:border-[#2B3732] bg-[#FAFAF8] dark:bg-[#131917] mt-14 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#4E5A53] dark:text-[#A1B0A8]">
-          <p>FungiGot — Educational Mycological Reference &amp; Taxonomic Workbench</p>
+          <div className="flex items-center gap-2.5">
+            <img
+              src="/assets/aistudio/rsz_fungigot_mushroom_identification_logo_71447113.jpg"
+              alt="FungiGot logo"
+              referrerPolicy="no-referrer"
+              className="w-7 h-7 rounded-md object-cover border border-[#D8DDD6] dark:border-[#2B3732] shrink-0"
+            />
+            <p>FungiGot — Educational Mycological Reference &amp; Taxonomic Workbench</p>
+          </div>
           <p>Taxonomy verified via GBIF &amp; iNaturalist · Never use for edibility decisions</p>
         </div>
       </footer>
