@@ -1,0 +1,6 @@
+{
+  "name": "FungiGot",
+  "description": "Scientific field-guide identification of macrofungi, wood-decay fungi, and wild mushrooms using multi-angle visual morphology and verified biodiversity taxonomy.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
